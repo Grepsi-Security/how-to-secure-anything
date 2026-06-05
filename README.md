@@ -173,6 +173,9 @@ Also, study the history of attacks. If I was designing a prison, I'd learn about
 - [Adversaries: Know Thy Opponent (from Saydjari's book)](https://learning.oreilly.com/library/view/engineering-trustworthy-systems/9781260118186/ch6.xhtml#ch6)
 - ["Who is your opponent?" (from Anderson's book)](https://www.cl.cam.ac.uk/~rja14/Papers/SEv3-ch2-dec18.pdf)
 
+Try theat model yourseld:
+- [Grepsi Threat Modelling](https://grepsi-sec.com/threat-model/) - Free browser-based threat modelling tool implementing the OWASP process with STRIDE and LINDDUN support, interactive DFD, and PDF export. No account required.
+
 ## Security policies
 
 Policies are the high level properties we want our system to have. Policies are what we want to happen.
